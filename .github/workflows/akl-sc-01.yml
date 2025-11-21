@@ -10,6 +10,8 @@ jobs:
       contents: read
     steps:
     - name: Fetch static secrets from Akeyless
+      env:
+        NODE_TLS_REJECT_UNAUTHORIZED: '0'
       uses: akeyless-community/akeyless-github-action@v1.0.1
       id: fetch-secrets
       with:
